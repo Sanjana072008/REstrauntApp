@@ -6,6 +6,10 @@ To design a website for a Restaurant of your choice.
 Submission:
 
 Mention the GitHub Repo URL, Website URL in the submission text and attach the lab report pdf.
+# Spice Garden Restaurant
+
+## Live Website
+[Click here to view the Restaurant Website](https://sanjana072008.github.io/REstrauntApp/)
 
 Note:  
 
